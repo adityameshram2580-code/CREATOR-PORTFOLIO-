@@ -1,3 +1,9 @@
+import ivoryHouseImg from '../assets/images/ivory_house_branding_1797744257721.jpg';
+import daburHoneyImg from '../assets/images/dabur_honey_redesign_1797744258382.jpg';
+import lumierePerfumeImg from '../assets/images/lumiere_perfume_ad_1797744258614.jpg';
+import fashionMagazineImg from '../assets/images/editorial_fashion_magazine_1797744259141.jpg';
+import foodBrownieFantaImg from '../assets/images/food_brownie_fanta_1797744258357.jpg';
+
 export type PortfolioCategory =
   | 'All'
   | 'Social Media'
@@ -399,7 +405,7 @@ export const portfolioProjects: ProjectItem[] = [
     description:
       'Complete corporate visual identity for Ivory House Cafe rooted in rich chocolate brown and warm amber tones. Designed to translate the calm warmth of handcrafted coffee into every touchpoint from logo lockups to merchandise.',
     tools: ['Adobe Illustrator', 'Adobe Photoshop'],
-    imageUrl: '/src/assets/images/ivory_house_branding_1797744257721.jpg',
+    imageUrl: ivoryHouseImg,
     isPreviewAsset: true,
     assetReplaceHint: 'Replace with Ivory House Cafe branding deck export (portfolio page 7).',
     artworkPreset: 'ivory-house',
@@ -448,7 +454,7 @@ export const portfolioProjects: ProjectItem[] = [
     description:
       'A conceptual packaging and label redesign exploring a cleaner shelf presence for Dabur Honey. Reimagines the logo framing, label hierarchy, and glass presentation with glowing amber warmth and contemporary clarity.',
     tools: ['Adobe Photoshop', 'Adobe Illustrator'],
-    imageUrl: '/src/assets/images/dabur_honey_redesign_1797744258382.jpg',
+    imageUrl: daburHoneyImg,
     isPreviewAsset: true,
     assetReplaceHint: 'Replace with Dabur Honey packaging redesign board (portfolio page 6).',
     artworkPreset: 'dabur-honey',
@@ -481,7 +487,7 @@ export const portfolioProjects: ProjectItem[] = [
     description:
       'Editorial fragrance advertisement crafted with chiaroscuro lighting, smoked glass reflections and refined luxury composition for magazine print and digital placement.',
     tools: ['Adobe Photoshop', 'Photography'],
-    imageUrl: '/src/assets/images/lumiere_perfume_ad_1797744258614.jpg',
+    imageUrl: lumierePerfumeImg,
     isPreviewAsset: true,
     assetReplaceHint: 'Replace with Lumiere perfume advertisement design (portfolio page 5).',
     artworkPreset: 'lumiere',
@@ -498,7 +504,7 @@ export const portfolioProjects: ProjectItem[] = [
     description:
       'High-fashion beauty magazine cover and editorial spread pairing sculptural golden portraiture with balanced masthead typography and refined cover lines.',
     tools: ['Adobe Photoshop', 'Adobe Illustrator'],
-    imageUrl: '/src/assets/images/editorial_fashion_magazine_1797744259141.jpg',
+    imageUrl: fashionMagazineImg,
     isPreviewAsset: true,
     assetReplaceHint: 'Replace with Golden Glamour magazine cover export (portfolio page 5).',
     artworkPreset: 'golden-glamour',
@@ -579,7 +585,7 @@ export const portfolioProjects: ProjectItem[] = [
     description:
       'Moody commercial studio photography highlighting rich chocolate brownie textures beside chilled effervescent citrus beverage reflections on dark slate.',
     tools: ['Photography', 'Adobe Photoshop'],
-    imageUrl: '/src/assets/images/food_brownie_fanta_1797744258357.jpg',
+    imageUrl: foodBrownieFantaImg,
     isPreviewAsset: true,
     assetReplaceHint: 'Replace with original food photography shoot (portfolio page 10).',
     artworkPreset: 'photo-food',
@@ -938,7 +944,7 @@ export const portfolioProjects: ProjectItem[] = [
     description:
       'Studio fashion portraiture focused on directional rim lighting, poise and clean editorial framing.',
     tools: ['Photography', 'Adobe Photoshop'],
-    imageUrl: '/src/assets/images/editorial_fashion_magazine_1797744259141.jpg',
+    imageUrl: fashionMagazineImg,
     isPreviewAsset: true,
     assetReplaceHint: 'Replace with original fashion portrait shot (portfolio page 10).',
     artworkPreset: 'photo-fashion',
@@ -969,7 +975,7 @@ export const portfolioProjects: ProjectItem[] = [
     description:
       'Controlled glass reflections and warm caustic backlighting capturing the sculptural presence of fine fragrance packaging.',
     tools: ['Photography', 'Adobe Photoshop'],
-    imageUrl: '/src/assets/images/lumiere_perfume_ad_1797744258614.jpg',
+    imageUrl: lumierePerfumeImg,
     isPreviewAsset: true,
     assetReplaceHint: 'Replace with original perfume product photo (portfolio page 10).',
     artworkPreset: 'photo-perfume',
@@ -985,7 +991,7 @@ export const portfolioProjects: ProjectItem[] = [
     description:
       'Commercial tabletop lighting balancing texture fidelity, specular edge control and clean negative space for brand usage.',
     tools: ['Photography', 'Adobe Photoshop'],
-    imageUrl: '/src/assets/images/dabur_honey_redesign_1797744258382.jpg',
+    imageUrl: daburHoneyImg,
     isPreviewAsset: true,
     assetReplaceHint: 'Replace with original product photography (portfolio page 10).',
     artworkPreset: 'photo-product',
@@ -1037,7 +1043,7 @@ export const reelsData: ReelItem[] = [
     category: 'Motion Graphics',
     videoUrl: '',
     instagramUrl: 'https://www.instagram.com/ar_production203/',
-    thumbnailUrl: '/src/assets/images/ivory_house_branding_1797744257721.jpg',
+    thumbnailUrl: ivoryHouseImg,
     palette: ['#1A1026', '#8B5CF6', '#C6862D'],
     isConfigured: false,
     description:
@@ -1050,7 +1056,7 @@ export const reelsData: ReelItem[] = [
     category: 'Video Editing',
     videoUrl: '',
     instagramUrl: 'https://www.instagram.com/ar_production203/',
-    thumbnailUrl: '/src/assets/images/lumiere_perfume_ad_1797744258614.jpg',
+    thumbnailUrl: lumierePerfumeImg,
     palette: ['#100B24', '#3B82F6', '#F59E0B'],
     isConfigured: false,
     description:
@@ -1063,7 +1069,7 @@ export const reelsData: ReelItem[] = [
     category: 'Photography & Film',
     videoUrl: '',
     instagramUrl: 'https://www.instagram.com/ar_production203/',
-    thumbnailUrl: '/src/assets/images/editorial_fashion_magazine_1797744259141.jpg',
+    thumbnailUrl: fashionMagazineImg,
     palette: ['#160B1E', '#D946EF', '#D4AF37'],
     isConfigured: false,
     description:
@@ -1076,7 +1082,7 @@ export const reelsData: ReelItem[] = [
     category: 'Social Media Reels',
     videoUrl: '',
     instagramUrl: 'https://www.instagram.com/ar_production203/',
-    thumbnailUrl: '/src/assets/images/food_brownie_fanta_1797744258357.jpg',
+    thumbnailUrl: foodBrownieFantaImg,
     palette: ['#1A0E0A', '#F97316', '#8B5CF6'],
     isConfigured: false,
     description:
